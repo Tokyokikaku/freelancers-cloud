@@ -20,6 +20,9 @@ service:
 
 *このサービスはApp Storeで配信されているため、画面の画像は掲載していません。*
 
+> **あなたの個人開発サービスも、Yupirで紹介しませんか？**
+> 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。
+
 ## できること
 
 - **駅ごとの写真記録：** 降りた駅で写真を撮って、一言を添える。ラーメン・カフェ・猫などのジャンルや、鉄道会社で見返せる
@@ -35,7 +38,13 @@ service:
 - **ぬい撮りや食べ歩きにも。** App Storeの説明では、デートや食べ歩き、ぬい撮りのお出かけにも使えると紹介されています。
 - **使える条件。** iPhoneのみ対応で、iOS 17以上が必要です。みんなで行く機能は、全員がStoppyを入れてiCloudにサインインしたiPhoneで使えます。駅データは駅データ.jpとWikidataを使っています。
 
+> **このサービスのように、あなたのサービスも読者に届けませんか？**
+> Yupirでは、個人開発のサービスを紹介しています。掲載・PRのご相談は[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から。
+
 ## リンク
 
 - サービス: [Stoppy - 路線に並ぶおでかけアルバム（App Store）](https://apps.apple.com/jp/app/id6832865880)
 - 開発者のX: [@inoue_noue_ueue](https://x.com/inoue_noue_ueue)
+
+> **個人開発のサービスを作った方へ**
+> Yupirで、あなたのサービスも紹介しませんか。掲載・PRのご相談は[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。

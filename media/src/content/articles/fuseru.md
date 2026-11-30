@@ -20,6 +20,9 @@ service:
 
 *このサービスはApp Storeで配信されているため、画面の画像は掲載していません。*
 
+> **あなたの個人開発サービスも、Yupirで紹介しませんか？**
+> 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。
+
 ## できること
 
 - **1日の上限：** 合計の利用時間が上限に達したら、制限がかかる
@@ -35,8 +38,14 @@ service:
 - **Screen Timeの許可が必要。** 使うにはiPhoneのScreen Timeへのアクセスを許可する必要があります。対応はiOS 17.0以降のiPhoneで、言語は日本語と英語です。
 - **公開直後から反応が大きい。** 告知の投稿は、2026年11月19日の確認時点で、いいねが約1,000、表示が約6.7万回でした（[投稿](https://x.com/nakamy3/status/2122238132007677989)）。
 
+> **このサービスのように、あなたのサービスも読者に届けませんか？**
+> Yupirでは、個人開発のサービスを紹介しています。掲載・PRのご相談は[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から。
+
 ## リンク
 
 - サービス: [ふせる。スマホ制限・SNS制限（App Store）](https://apps.apple.com/jp/app/id6830745351)
 - 開発者のX: [@nakamy3](https://x.com/nakamy3)
 - 公開の告知（X）: [デジタルデトックスのアプリ「ふせる。」をリリースしました](https://x.com/nakamy3/status/2122238132007677989)
+
+> **個人開発のサービスを作った方へ**
+> Yupirで、あなたのサービスも紹介しませんか。掲載・PRのご相談は[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。
