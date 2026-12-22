@@ -8,7 +8,7 @@ category: lifestyle
 service:
   name: ほっしーシフトアプリ
   url: https://shift-app2026.github.io/shift-app/about.html
-  developerName: 伊藤幸子
+  developerName: ほっしー
   developerXHandle: hosshii_shift
 ogImage: ./images/hosshii-og.jpg
 ---
@@ -17,7 +17,7 @@ ogImage: ./images/hosshii-og.jpg
 
 「ほっしーシフトアプリ」は、掛け持ちしているアルバイトのシフトと、お給料の見込額をまとめて管理するアプリです。LINE公式アカウントを友だち追加して、案内に沿って使い始めます。
 
-開発したのは、会社勤めをしながら2つのアルバイトを掛け持ちしている伊藤幸子さん。シフトの管理や毎月のお給料の計算に自分が苦労したことから、仕事の合間に少しずつ作ったと、掲載依頼のメールで説明しています。
+開発したのは、会社勤めをしながら2つのアルバイトを掛け持ちしているほっしーさん。シフトの管理や毎月のお給料の計算に自分が苦労したことから、仕事の合間に少しずつ作ったと、掲載依頼のメールで説明しています。
 
 ![ほっしーシフトアプリの紹介ページ。「シフトもお給料も、まとめて管理したいあなたへ」の見出しと、LINEの友だち追加ボタン](./images/hosshii-top.jpg)
 
@@ -25,7 +25,6 @@ ogImage: ./images/hosshii-og.jpg
 
 > **あなたの個人開発サービスも、Yupirで紹介しませんか？**
 > 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。
-
 ## できること
 
 公式サイトに載っている、主な機能です。
@@ -43,7 +42,6 @@ ogImage: ./images/hosshii-og.jpg
 
 > **このサービスのように、あなたのサービスも読者に届けませんか？**
 > Yupirでは、個人開発のサービスを紹介しています。掲載・PRのご相談は[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から。
-
 ## リンク
 
 - サービス: [ほっしーシフトアプリ 公式サイト](https://shift-app2026.github.io/shift-app/about.html)
