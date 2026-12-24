@@ -9,6 +9,7 @@ service:
   name: LotusSaju
   url: https://jp.myfateseer.com/
   developerName: yeko
+ogImage: ./images/lotussaju-og.jpg
 ---
 
 ## どんなサービス？
@@ -16,6 +17,10 @@ service:
 「LotusSaju」は、生年月日と生まれた時刻から命式を出す、韓国式の四柱推命のWebサービスです。会員登録なしですぐに始められます。公式サイトでは「万年暦で計算し、まず過去で確かめます」と説明しています。
 
 韓国の四柱推命を、日本語で楽しめるようにしたいと、開発者は掲載依頼のメールで書いています。
+
+![LotusSajuのトップ画面。雪の夜の路地に、四柱推命や紫微斗数の店が並んでいる](./images/lotussaju-top.jpg)
+
+*画像：LotusSaju公式サイト（2026年12月24日に取得）*
 
 > **あなたの個人開発サービスも、Yupirで紹介しませんか？**
 > 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。

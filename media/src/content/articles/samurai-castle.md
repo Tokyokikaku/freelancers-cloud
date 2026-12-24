@@ -9,6 +9,7 @@ service:
   name: サムライキャッスル：戦国タワーディフェンス
   url: https://play.google.com/store/apps/details?id=com.sengoku.castledefense&hl=ja&gl=JP
   developerName: poker h
+ogImage: ./images/samurai-castle-og.jpg
 ---
 
 ## どんなサービス？
@@ -17,7 +18,9 @@ service:
 
 アカウント登録は不要です。ダウンロードは無料で、広告を含みます。
 
-*このサービスはGoogle Playで配信されているため、画面の画像は掲載していません。*
+![サムライキャッスルのGoogle Playのページ。城のアイコンと、戦闘や編成の画面](./images/samurai-castle-top.jpg)
+
+*画像：Google Play「サムライキャッスル：戦国タワーディフェンス」（2026年12月24日に取得）*
 
 > **あなたの個人開発サービスも、Yupirで紹介しませんか？**
 > 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。

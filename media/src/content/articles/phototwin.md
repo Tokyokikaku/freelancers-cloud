@@ -10,6 +10,7 @@ service:
   url: https://apps.apple.com/jp/app/id6843288206
   developerName: IRUMX
   developerXHandle: irumxstudio
+ogImage: ./images/phototwin-og.jpg
 ---
 
 ## どんなサービス？
@@ -18,7 +19,9 @@ service:
 
 2026年12月6日にApp Storeで公開されました。開発者は、写真整理アプリにはサブスクリプション型が多く、写真を外部に送るものもあるなかで、端末内で完結して一度だけ払えば使えるものが少ないと感じて作ったと、掲載依頼のメールで説明しています。
 
-*このサービスはApp Storeで配信されているため、画面の画像は掲載していません。*
+![PhotoTwinのApp Storeのページ。空く容量の表示や、ベスト3枚を選ぶ画面](./images/phototwin-top.jpg)
+
+*画像：App Store「PhotoTwin - 重複写真を整理」（2026年12月24日に取得）*
 
 > **あなたの個人開発サービスも、Yupirで紹介しませんか？**
 > 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。

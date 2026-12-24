@@ -10,6 +10,7 @@ service:
   url: https://apps.apple.com/jp/app/storyroom-memory-ideas/id6825446516
   developerName: Zhili Chen
   developerXHandle: qxtechapp
+ogImage: ./images/storyroom-og.jpg
 ---
 
 ## どんなサービス？
@@ -18,7 +19,9 @@ service:
 
 開発者は、写真アプリの代わりではなく、選んだいくつかの思い出と、その背景にある物語を一緒に残すためのアプリだと説明しています。
 
-*このサービスはApp Storeで配信されているため、画面の画像は掲載していません。*
+![StoryRoomの公式サイト。「思い出に、部屋を。つなげて、自分だけの物語に。」の見出しと、立体の部屋の画面](./images/storyroom-top.jpg)
+
+*画像：StoryRoom公式サイト（2026年12月24日に取得）*
 
 > **あなたの個人開発サービスも、Yupirで紹介しませんか？**
 > 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。

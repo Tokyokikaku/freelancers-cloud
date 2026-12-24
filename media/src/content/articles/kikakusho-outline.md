@@ -9,6 +9,7 @@ service:
   name: 企画書・報告書の構成メーカー
   url: https://wpo-creative-store.magicalbolt128.chatgpt.site/outline-tool
   developerName: WPO Creative Studio
+ogImage: ./images/kikakusho-outline-og.jpg
 ---
 
 ## どんなサービス？
@@ -16,6 +17,10 @@ service:
 「企画書・報告書の構成メーカー」は、資料の種類を選んで、わかっている内容を入力すると、下書きの構成をその場で作ってくれる無料のブラウザツールです。登録は不要で、入力した内容はサーバーに送信しないと、公式ページに書かれています。
 
 白紙の状態から資料を作るときの手間を減らすために、AIを活用して作ったと、開発者は掲載依頼のメールで説明しています。
+
+![企画書・報告書の構成メーカーの画面。左に入力欄、右に下書きが表示されている](./images/kikakusho-outline-top.jpg)
+
+*画像：企画書・報告書の構成メーカー公式ページ（2026年12月24日に取得）*
 
 > **あなたの個人開発サービスも、Yupirで紹介しませんか？**
 > 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。

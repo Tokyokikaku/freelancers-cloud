@@ -9,6 +9,7 @@ service:
   name: Veriquire
   url: https://veriquire.com/ja/
   developerName: Mars
+ogImage: ./images/veriquire-og.jpg
 ---
 
 ## どんなサービス？
@@ -16,6 +17,10 @@ service:
 「Veriquire」は、PDFの結合や分割、圧縮などを、ブラウザ上で行える無料のツール集です。公式サイトには、無料ツールは端末内で処理され、会員登録はいらないと書かれています。日本語の画面があります。
 
 一方で、銀行の明細書をExcelにしたり、スキャンしたPDFをWordにしたりする「Pro変換」は、任意の有料機能です。
+
+![Veriquireの公式サイト。「PDFを無料編集 端末内で完結」の見出しと、よく使うツールの一覧](./images/veriquire-top.jpg)
+
+*画像：Veriquire公式サイト（2026年12月24日に取得）*
 
 > **あなたの個人開発サービスも、Yupirで紹介しませんか？**
 > 掲載・PRのご相談は、[お問い合わせページ](https://yupir.tyokikaku.co.jp/contact/#interview)から受け付けています。
